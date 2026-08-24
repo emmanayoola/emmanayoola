@@ -74,17 +74,6 @@ Data Engineer with hands-on experience designing and maintaining scalable ETL/EL
 - Automated the full pipeline with Databricks Jobs and orchestration notebooks
 **Stack:** `Databricks` `PySpark` `Python` `SQL` `Delta Lake` `Medallion Architecture`
  
----
- 
-### 💰 Financial Data Pipeline *(coming soon — not yet pushed to GitHub)*
-> End-to-end pipeline integrating third-party financial data for ML consumption
- 
-- Integrated financial data via REST APIs with missing-value handling and normalisation
-- Applied feature engineering to deliver AI-ready, well-documented datasets
-- Supported LSTM-based machine learning revenue forecasting workflows
-**Stack:** `Python` `REST API` `LSTM` `Deep Learning`
- 
----
  
 ## 📊 What I Work On
  
